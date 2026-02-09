@@ -1,0 +1,26 @@
+h1{
+    color: deeppink;
+    text-align: center;
+    background-color:lightpink
+}
+p{
+    border:4px;
+    border-style:solid
+    border-color: red;
+}
+body{
+    background-color:limegreen
+}
+#head2 {
+    color:greenyellow
+}
+th,td,table{
+    border-color: crimson;
+}
+.class2{
+    background-color: crimson;
+    border:3px solid black;
+    margin:  40px 20px 40px 20px;
+    padding:30px;
+
+}
